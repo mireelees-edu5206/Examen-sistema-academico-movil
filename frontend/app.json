@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Sistema Académico",
+    "slug": "sistema-academico",
+    "version": "1.0.0",
+    "scheme": "sistema-academico",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1e3a5f"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1e3a5f"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-router"]
+  }
+}
